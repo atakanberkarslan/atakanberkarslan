@@ -1,16 +1,14 @@
-## Hi there 👋
+# Atakan Berk Arslan
 
-<!--
-**atakanberkarslan/atakanberkarslan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Communication Engineering student at Istanbul Technical University (expected graduation: January 2028).
 
-Here are some ideas to get you started:
+**Interests:** RF and wireless communications, antennas, signal processing, machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** MATLAB/Simulink, Python, C++, HFSS, LTspice
+
+## Projects
+- **Signal coverage prediction:** RSRP prediction from 4G/LTE measurements with MATLAB
+- **Blood glucose prediction:** data pipeline for an LSTM forecasting project
+- **Patch antenna:** HFSS model of a published low-profile antenna
+
+Open to internships (3 days a week): atakanberkarslan23@gmail.com
